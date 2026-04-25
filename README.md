@@ -1,3 +1,6 @@
+Remember the Readme.md is bad as I exported diretly from hugging with AI ＞︿＜
+
+
 ---
 title: Bpe Tokenizer Demo
 emoji: 🚀
