@@ -1,6 +1,3 @@
-Remember the Readme.md is bad as I exported diretly from hugging with AI ＞︿＜
-
-
 ---
 title: Bpe Tokenizer Demo
 emoji: 🚀
@@ -13,5 +10,7 @@ pinned: false
 license: apache-2.0
 short_description: Cheap knockoff of  Tiktoken(GPT4)
 ---
+Remember the Readme.md is bad as I exported diretly from hugging with AI ＞︿＜
+
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
